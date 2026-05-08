@@ -5,6 +5,10 @@ from sklearn.ensemble import RandomForestRegressor
 from ai.preprocessing import DataPreprocessor
 
 class DataReconstructor:
+    """
+    Handles the reconstruction of missing data using advanced machine learning
+    techniques such as K-Nearest Neighbors and Random Forest imputation.
+    """
     def __init__(self, method='knn'):
         self.method = method
         self.preprocessor = DataPreprocessor()
