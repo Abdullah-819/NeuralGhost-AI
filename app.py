@@ -208,6 +208,7 @@ st.markdown("""
     /* Hide redundant elements but keep sidebar toggle */
     #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
+    /* Sidebar Visibility Toggle Fix */
     header {
         background-color: transparent !important;
     }
