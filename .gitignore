@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Data
+datasets/uploaded/*
+datasets/processed/*
+!datasets/uploaded/.gitkeep
+!datasets/processed/.gitkeep
+*.csv
+*.xlsx
+
+# Models
+models/*.pkl
+!models/.gitkeep
+
+# Environment
+.env
+.ipynb_checkpoints
