@@ -112,6 +112,7 @@ st.markdown("""
     }
 
     /* Full Page Liquid Background with Breath Animation */
+    /* Implements a fluid, breathing background effect */
     .stApp {
         background: 
             radial-gradient(circle at 0% 0%, rgba(112, 0, 255, 0.15) 0%, transparent 40%),
