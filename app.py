@@ -23,6 +23,7 @@ st.set_page_config(
 )
 
 # --- PRELOADER & SPLASH SCREEN LOGIC ---
+# Professional branding and initialization sequence
 if 'initialized' not in st.session_state:
     st.session_state['initialized'] = False
 
