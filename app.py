@@ -94,7 +94,8 @@ if not st.session_state['initialized']:
     placeholder.empty()
     st.session_state['initialized'] = True
 
-# --- ADVANCED LIQUID GLASS CSS ---
+# --- PREMIUM UI THEME START ---
+# Custom CSS for high-end appearance
 st.markdown("""
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=Space+Grotesk:wght@300;500;700&display=swap');
