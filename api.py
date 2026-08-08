@@ -6,7 +6,7 @@ from ai.reconstruction import DataReconstructor
 from ai.train_model import ModelTrainer
 from utils.file_handler import FileHandler
 from utils.visualization import Visualizer
-
+#fastapi configuration below
 app = FastAPI(title="NeuralGhost API")
 
 app.add_middleware(
